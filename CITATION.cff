@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this dataset."
+title: "Data and code for: Soil salinity in relation to a shallow water table in a hyper-arid oasis, and the fitness of global soil maps for irrigation management"
+type: dataset
+version: 1.0.0
+date-released: "2026-12-11"
+license: CC-BY-4.0
+abstract: "Soil profile data (30 profiles, 70 horizons, sampled to the water table in November 2025), water quality of 35 irrigation wells, values of SoilGrids 2.0, iSDAsoil, a global soil salinity map, Sentinel-2 and satellite embeddings extracted at the profile locations, and the Python and Earth Engine code used for the analysis, Siwa Oasis, Western Desert, Egypt."
+keywords:
+  - soil salinity
+  - shallow groundwater
+  - SoilGrids
+  - global soil maps
+  - Aridisols
+  - Siwa Oasis
+  - Egypt
+authors:
+  - family-names: El-Naggar
+    given-names: Ahmed G.
+    affiliation: "IHE Delft Institute for Water Education, Delft, The Netherlands"
+    orcid: "https://orcid.org/0000-0003-3487-5326"
+  - family-names: Abdel-Hamed
+    given-names: Enas Mohamed Wagdi
+    affiliation: "Soil Science Department, Faculty of Agriculture, Zagazig University, Zagazig, Egypt"
+    orcid: "https://orcid.org/0000-0001-9929-0375"
+  - family-names: Alnaimy
+    given-names: Manal A.
+    affiliation: "Soil Science Department, Faculty of Agriculture, Zagazig University, Zagazig, Egypt"
+    orcid: "https://orcid.org/0000-0003-3872-9553"
+repository-code: "https://github.com/El-Naggar8876/siwa-soil-salinity-water-table"
