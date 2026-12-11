@@ -1,0 +1,31 @@
+profile,longitude,latitude,water_table_cm,physiographic_unit,drainage_class,order,subgroup,land_use
+1,25.684766,29.247351,125.0,Pediplains,well drained,Aridisols,Typic Haplocalcids,Berseem
+2,25.7078,29.227899,40.0,Pediplains waterlogged,poorly drained,Aridisols,Aquic Haplocalcids,Not Cultivated
+3,25.735954,29.202306,90.0,Pediplains,moderately drained,Aridisols,Calcic Haplosalids,Not Cultivated
+4,25.764619,29.188997,50.0,Pediplains,poorly drained,Aridisols,Typic Aquisalids,Not Cultivated
+5,25.798915,29.159308,50.0,Pediplains,poorly drained,Aridisols,Calcic Aquisalids,Not Cultivated
+6,25.675874,29.241483,75.0,Pediplains,moderately drained,Aridisols,Aquic Haplocambids,Olive
+7,25.641768,29.267005,70.0,Pediplains,moderately drained,Aridisols,Aquic Haplocalcids,Olive
+8,25.551678,29.243768,80.0,Pediplains,moderately drained,Aridisols,Aquic Haplocalcids,Date Palm
+9,25.524036,29.239673,80.0,Pediplains,moderately drained,Aridisols,Aquic Haplocalcids,Berseem
+10,25.532738,29.218686,90.0,Pediplains,moderately drained,Entisols,Oxyaquic Torripsamments,Date Palm
+11,25.512775,29.199746,75.0,Pediplains,moderately drained,Aridisols,Aquic Haplocalcids,Date Palm
+12,25.493324,29.181319,90.0,Aeolian plain,moderately drained,Aridisols,Aquic Haplocalcids,Olive
+13,25.544,29.197187,95.0,Aeolian plain,moderately drained,Entisols,Oxyaquic Torripsamments,Berseem
+14,25.530691,29.177224,95.0,Aeolian plain,moderately drained,Entisols,Oxyaquic Torripsamments,Berseem
+15,25.561403,29.162379,100.0,Aeolian plain,well drained,Aridisols,Typic Haplocalcids,Berseem
+16,25.501002,29.244279,85.0,Pediplains,moderately drained,Aridisols,Typic Haplocalcids,Olive
+17,25.717782,29.122964,50.0,Aeolian plain waterlogged,poorly drained,Aridisols,Aquic Haplocalcids,Not Cultivated
+18,25.652185,29.146337,50.0,Pediplains waterlogged,poorly drained,Aridisols,Aquic Haplocalcids,Not Cultivated
+19,25.770505,29.120917,85.0,Aeolian plain cultivated,moderately drained,Aridisols,Aquic Haplocalcids,Date Palm
+20,25.46735,29.247632,120.0,Aeolian plain cultivated,well drained,Aridisols,Typic Haplocambids,Berseem
+21,25.4338,29.237638,120.0,Aeolian plain cultivated,well drained,Aridisols,Typic Haplocalcids,Olive
+22,25.425591,29.257626,120.0,Aeolian plain,well drained,Aridisols,Typic Haplocambids,Olive
+23,25.39097,29.262266,130.0,Aeolian plain,well drained,Aridisols,Typic Haplocambids,Olive
+24,25.40953,29.21658,90.0,Pediplains,moderately drained,Aridisols,Aquic Haplocalcids,Berseem
+25,25.383831,29.217294,90.0,Pediplains,moderately drained,Aridisols,Aquic Haplocalcids,Date Palm
+26,25.351709,29.214082,120.0,Aeolian plain,well drained,Aridisols,Typic Haplocalcids,Date Palm
+27,25.351352,29.236568,70.0,Pediplains,moderately drained,Entisols,Oxyaquic Torripsamments,Date Palm
+28,25.336718,29.257626,90.0,Pediplains cultivated,moderately drained,Aridisols,Aquic Haplocalcids,Date Palm
+29,25.308878,29.271189,90.0,Pediplains cultivated,moderately drained,Aridisols,Aquic Haplocalcids,Date Palm
+30,25.295672,29.222648,120.0,Pediplains cultivated,well drained,Entisols,Typic Torripsamments,Date Palm

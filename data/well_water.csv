@@ -1,0 +1,36 @@
+well,longitude,latitude,aquifer,group,TDS_mg_L,chloride_mg_L,chloride_meq_L,SAR,ECw_estimated_dS_m,infiltration_restriction_FAO29
+1,25.438,29.2312,carbonate,saline,8177.0,3014,85.0,4.98,12.78,none
+2,25.4119,29.2112,carbonate,saline,7290.0,2719,76.7,3.67,11.39,none
+3,25.4285,29.2249,carbonate,saline,6120.0,2749,77.5,2.89,9.56,none
+4,25.5096,29.2377,carbonate,saline,7170.0,2698,76.1,3.11,11.2,none
+5,25.5326,29.2284,carbonate,saline,11567.0,5190,146.4,4.78,18.07,none
+6,25.5233,29.2073,carbonate,saline,8498.0,3457,97.5,5.89,13.28,none
+7,25.502,29.1817,carbonate,saline,5290.0,2566,72.4,7.98,8.27,none
+8,25.4904,29.1873,carbonate,saline,4378.0,2198,62.0,3.87,6.84,none
+9,25.6821,29.2558,carbonate,saline,4520.0,2098,59.2,2.58,7.06,none
+10,25.5378,29.2046,carbonate,saline,7980.0,3801,107.2,2.98,12.47,none
+11,25.5461,29.1837,carbonate,saline,3678.0,1276,36.0,5.86,5.75,none
+12,25.6271,29.2673,carbonate,saline,3789.0,1259,35.5,2.67,5.92,none
+13,25.5754,29.1568,carbonate,saline,2134.0,1178,33.2,1.78,3.33,none
+14,25.7031,29.2093,carbonate,saline,11678.0,5960,168.1,6.9,18.25,none
+15,25.7376,29.1867,carbonate,saline,6289.0,2150,60.6,3.65,9.83,none
+16,25.763,29.1685,carbonate,saline,7723.0,3896,109.9,3.13,12.07,none
+17,25.7921,29.1542,carbonate,saline,6234.0,3160,89.1,2.98,9.74,none
+18,25.31931,29.28025,Nubian sandstone,fresh,239.82,56,1.6,1.99,0.37,slight to moderate
+19,25.31475,29.26778,Nubian sandstone,fresh,249.61,71,2.0,2.91,0.39,slight to moderate
+20,25.32711,29.26428,Nubian sandstone,fresh,365.41,84,2.4,1.78,0.57,slight to moderate
+21,25.34533,29.25086,Nubian sandstone,fresh,378.98,73,2.1,2.65,0.59,slight to moderate
+22,25.35603,29.23167,Nubian sandstone,fresh,197.98,53,1.5,1.67,0.31,slight to moderate
+23,25.36864,29.22161,Nubian sandstone,fresh,167.54,41,1.2,1.0,0.26,slight to moderate
+24,25.35403,29.20672,Nubian sandstone,fresh,244.67,72,2.0,1.12,0.38,slight to moderate
+25,25.39192,29.22478,Nubian sandstone,fresh,249.09,71,2.0,2.89,0.39,slight to moderate
+26,25.38575,29.22181,Nubian sandstone,fresh,358.22,116,3.3,2.34,0.56,slight to moderate
+27,25.40178,29.20819,Nubian sandstone,fresh,218.98,57,1.6,1.67,0.34,slight to moderate
+28,25.4045,29.21728,Nubian sandstone,fresh,339.04,120,3.4,1.7,0.53,slight to moderate
+29,25.41375,29.20908,Nubian sandstone,fresh,233.89,88,2.5,1.3,0.37,slight to moderate
+30,25.42597,29.21117,Nubian sandstone,fresh,215.09,63,1.8,1.69,0.34,slight to moderate
+31,25.47614,29.24006,Nubian sandstone,fresh,209.98,58,1.6,1.13,0.33,slight to moderate
+32,25.49561,29.241,Nubian sandstone,fresh,427.98,142,4.0,2.1,0.67,slight to moderate
+33,25.50753,29.23856,Nubian sandstone,fresh,410.87,156,4.4,1.12,0.64,slight to moderate
+34,25.70947,29.12878,Nubian sandstone,fresh,564.98,139,3.9,2.98,0.88,none
+35,25.67797,29.14139,Nubian sandstone,fresh,346.9,99,2.8,3.15,0.54,slight to moderate
